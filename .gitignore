@@ -1,0 +1,12 @@
+src/
+tools/
+bak/
+art/
+dist/
+preview/
+build.py
+DEV.md
+pro.txt
+*.src
+*.zip
+*.bak
